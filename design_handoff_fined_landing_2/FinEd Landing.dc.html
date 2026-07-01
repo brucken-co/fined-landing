@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Spectral:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  ::selection { background: #e8d3bf; }
+</style>
+</helmet>
+
+<section style="display:flex;flex-direction:column;align-items:center;gap:18px;padding:64px 56px 96px;background:#d7ddca;font-family:'Hanken Grotesk',-apple-system,sans-serif;">
+
+  <div id="4a" style="display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+    <span style="display:inline-flex;align-items:center;justify-content:center;background:#3d6049;color:#f2f5ee;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">4a</span>
+    <span style="font-size:14px;color:#5f6e64;font-weight:500;">Versão mobile (da <a href="#3a" style="color:#3d6049;">3a</a>) — 390px</span>
+  </div>
+
+  <!-- phone frame -->
+  <div style="width:414px;background:#22302a;border-radius:46px;padding:12px;box-shadow:0 40px 80px -40px rgba(34,48,42,0.6);">
+    <div style="width:390px;height:844px;overflow-y:auto;overflow-x:hidden;background:#f6f7f3;border-radius:36px;color:#22302a;font-family:'Hanken Grotesk',sans-serif;position:relative;">
+
+      <!-- top bar -->
+      <div style="position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;background:#eef2eaf2;backdrop-filter:blur(8px);border-bottom:1px solid #e2e7dd;">
+        <div style="display:flex;align-items:center;gap:9px;"><svg width="26" height="26" viewBox="0 0 64 64" fill="none"><path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#4f7a5f"/><path d="M32 44 C 32 36, 32 32, 32 28" stroke="#f6f7f3" stroke-width="3.2" stroke-linecap="round"/><path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#f6f7f3"/><path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#cddcc4"/></svg><span style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-0.02em;">Fin<span style="color:#4f7a5f;">Ed</span></span></div>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;text-decoration:none;">Começar</a>
+      </div>
+
+      <!-- hero -->
+      <div style="padding:36px 22px 32px;background:#eef2ea;">
+        <div style="display:inline-flex;align-items:center;gap:8px;background:#e0e9dc;color:#3d6049;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:999px;margin-bottom:20px;">Um passo de cada vez</div>
+        <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:34px;line-height:1.06;letter-spacing:-0.03em;margin:0 0 16px;text-wrap:balance;">O seu dinheiro cresce quando você entende.</h1>
+        <p style="font-size:16px;line-height:1.6;color:#4c5a51;margin:0 0 24px;">Converse como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, no seu ritmo.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:flex;align-items:center;justify-content:center;gap:9px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:16.5px;padding:16px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:19px;line-height:1;">→</span></a>
+        <div style="font-size:13px;color:#7d8a80;margin-top:12px;text-align:center;">Você começa a conversa. Nunca o contrário.</div>
+
+        <!-- chat mock -->
+        <div style="margin-top:26px;background:#e4ede2;border-radius:22px;padding:18px 14px;display:flex;flex-direction:column;gap:10px;">
+          <div style="align-self:flex-start;max-width:88%;background:#fff;border-radius:15px;border-top-left-radius:5px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:#2f3d34;box-shadow:0 1px 2px rgba(34,48,42,0.06);">Oi! Eu sou o FinEd. Posso te mostrar pra onde foi o seu dinheiro este mês — com os seus dados reais, sem digitar nada.</div>
+          <div style="align-self:flex-end;max-width:82%;background:#cddcc4;border-radius:15px;border-top-right-radius:5px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:#35402f;">quanto eu gastei com delivery?</div>
+          <div style="align-self:flex-start;max-width:90%;background:#fff;border-radius:15px;border-top-left-radius:5px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:#2f3d34;box-shadow:0 1px 2px rgba(34,48,42,0.06);">Foram <strong style="font-weight:600;">R$ 420</strong> em junho. Mas olha só: no geral você <strong style="font-weight:600;">guardou R$ 320 a mais</strong> que no mês passado. 🌱</div>
+        </div>
+      </div>
+
+      <!-- trust strip -->
+      <div style="display:flex;flex-direction:column;gap:8px;padding:20px 22px;border-top:1px solid #e2e7dd;border-bottom:1px solid #e2e7dd;background:#f6f7f3;font-size:14px;font-weight:500;color:#5f6e64;text-align:center;">
+        <span>Conexão regulada pelo Banco Central</span>
+        <span>Não vendemos os seus dados · Não é crédito</span>
+      </div>
+
+      <!-- how -->
+      <div style="padding:36px 22px;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:26px;letter-spacing:-0.02em;margin:0 0 28px;">Como funciona</h2>
+        <div style="display:flex;flex-direction:column;gap:0;">
+          <div style="display:grid;grid-template-columns:1fr;gap:0;padding-bottom:24px;border-left:2px solid #d3ddcc;margin-left:16px;padding-left:28px;position:relative;">
+            <div style="position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:14px;">1</div>
+            <h3 style="font-size:17px;font-weight:600;margin:0 0 6px;">Você inicia a conversa</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem. A iniciativa é sempre sua.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr;gap:0;padding-bottom:24px;border-left:2px solid #d3ddcc;margin-left:16px;padding-left:28px;position:relative;">
+            <div style="position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:14px;">2</div>
+            <h3 style="font-size:17px;font-weight:600;margin:0 0 6px;">Conecta as contas com um toque</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Pelo Open Finance regulado pelo Banco Central. Sem digitar nada e sem compartilhar a sua senha.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr;gap:0;border-left:2px solid transparent;margin-left:16px;padding-left:28px;position:relative;">
+            <div style="position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:14px;">3</div>
+            <h3 style="font-size:17px;font-weight:600;margin:0 0 6px;">Pergunta o que quiser</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">O FinEd explica com os seus números reais e te deixa decidir o próximo passo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- promessas -->
+      <div style="padding:36px 22px;background:#e4ede2;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:26px;letter-spacing:-0.02em;margin:0 0 8px;">As nossas promessas</h2>
+        <p style="font-size:15px;color:#5f6e64;margin:0 0 24px;">Confiança não se pede, se mostra.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="background:#f6f7f3;border-radius:14px;padding:20px 22px;"><h3 style="font-size:16.5px;font-weight:600;margin:0 0 6px;">Você sabe com quem fala</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Marca independente e transparente. Nada de mensagem disfarçada do seu banco.</p></div>
+          <div style="background:#f6f7f3;border-radius:14px;padding:20px 22px;"><h3 style="font-size:16.5px;font-weight:600;margin:0 0 6px;">Conexão regulada, não invasiva</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Open Finance regulado pelo Banco Central. Vemos transações — nunca o seu login ou senha.</p></div>
+          <div style="background:#f6f7f3;border-radius:14px;padding:20px 22px;"><h3 style="font-size:16.5px;font-weight:600;margin:0 0 6px;">Os seus dados são seus</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Não vendemos dados nem intermediamos crédito. Apague tudo quando quiser, conforme a LGPD.</p></div>
+          <div style="background:#f6f7f3;border-radius:14px;padding:20px 22px;"><h3 style="font-size:16.5px;font-weight:600;margin:0 0 6px;">Sem julgamento</h3><p style="font-size:14.5px;line-height:1.55;color:#4c5a51;margin:0;">Números com contexto, para você crescer no seu tempo.</p></div>
+        </div>
+      </div>
+
+      <!-- faz / não faz -->
+      <div style="padding:36px 22px;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.02em;margin:0 0 24px;text-wrap:balance;">O que o FinEd faz — e não faz</h2>
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#4f7a5f;margin-bottom:14px;">O FinEd faz</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:28px;">
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:17px;">✓</span><span style="font-size:15px;line-height:1.5;color:#2f3d34;">Mostra para onde vai o seu dinheiro, com os seus dados reais</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:17px;">✓</span><span style="font-size:15px;line-height:1.5;color:#2f3d34;">Explica o que está acontecendo, sem jargão</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:17px;">✓</span><span style="font-size:15px;line-height:1.5;color:#2f3d34;">Aponta assinaturas esquecidas e mudanças no mês</span></div>
+        </div>
+        <div style="background:#eef2ea;border-radius:16px;padding:24px 22px;">
+          <div style="font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3d6049;margin-bottom:14px;">O FinEd não faz</div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:17px;">✕</span><span style="font-size:15px;line-height:1.5;color:#4c5a51;">Não vende os seus dados</span></div>
+            <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:17px;">✕</span><span style="font-size:15px;line-height:1.5;color:#4c5a51;">Não oferece nem recomenda crédito</span></div>
+            <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:17px;">✕</span><span style="font-size:15px;line-height:1.5;color:#4c5a51;">Não manda mensagem sem você pedir</span></div>
+            <div style="display:flex;gap:12px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:17px;">✕</span><span style="font-size:15px;line-height:1.5;color:#4c5a51;">Não te julga pelos seus gastos</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- final cta -->
+      <div style="padding:40px 22px;background:#e0e9dc;text-align:center;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-0.02em;margin:0 0 14px;text-wrap:balance;">Comece quando você quiser.</h2>
+        <p style="font-size:15.5px;line-height:1.6;color:#4c5a51;margin:0 0 24px;">Sem custo para começar e sem cobrança disfarçada. Você manda a primeira mensagem — o FinEd caminha com você.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:flex;align-items:center;justify-content:center;gap:9px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:16.5px;padding:16px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:19px;line-height:1;">→</span></a>
+      </div>
+
+      <!-- footer -->
+      <div style="padding:24px 22px;background:#22302a;color:#a9b6a9;display:flex;flex-direction:column;gap:10px;font-size:12px;">
+        <span style="display:inline-flex;align-items:center;gap:9px;font-family:'Bricolage Grotesque',sans-serif;font-size:16px;font-weight:700;color:#f2f5ee;"><svg width="22" height="22" viewBox="0 0 64 64" fill="none"><path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#8fb397"/><path d="M32 44 C 32 36, 32 32, 32 28" stroke="#22302a" stroke-width="3.2" stroke-linecap="round"/><path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#22302a"/><path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#3d6049"/></svg>Fin<span style="color:#8fb397;">Ed</span></span>
+        <span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<section style="display:flex;flex-direction:column;align-items:center;gap:18px;padding:64px 56px 96px;background:#dfe4d8;font-family:'Hanken Grotesk',-apple-system,sans-serif;">
+
+  <div id="3a" style="width:1240px;display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+    <span style="display:inline-flex;align-items:center;justify-content:center;background:#3d6049;color:#f2f5ee;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">3a</span>
+    <span style="font-size:14px;color:#5f6e64;font-weight:500;">Versão desenvolvida — Crescimento sereno + conversacional</span>
+  </div>
+
+  <div style="width:1240px;background:#f6f7f3;color:#22302a;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(34,48,42,0.42);font-family:'Hanken Grotesk',sans-serif;">
+
+    <!-- nav -->
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:24px 72px;background:#eef2ea;border-bottom:1px solid #e2e7dd;">
+      <div style="display:flex;align-items:center;gap:11px;"><svg width="32" height="32" viewBox="0 0 64 64" fill="none"><path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#4f7a5f"/><path d="M32 44 C 32 36, 32 32, 32 28" stroke="#f6f7f3" stroke-width="3.2" stroke-linecap="round"/><path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#f6f7f3"/><path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#cddcc4"/></svg><span style="font-family:'Bricolage Grotesque',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.02em;">Fin<span style="color:#4f7a5f;">Ed</span></span></div>
+      <div style="display:flex;align-items:center;gap:30px;font-size:14.5px;color:#5f6e64;font-weight:500;">
+        <span>Como funciona</span><span>Por que confiar</span>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:8px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none;">Começar no WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- hero -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:76px 72px;background:#eef2ea;">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:8px;background:#e0e9dc;color:#3d6049;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:26px;">Um passo de cada vez</div>
+        <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:54px;line-height:1.04;letter-spacing:-0.03em;margin:0 0 24px;text-wrap:balance;">O seu dinheiro cresce quando você entende.</h1>
+        <p style="font-size:19px;line-height:1.6;color:#4c5a51;margin:0 0 32px;max-width:440px;">Converse como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:18px;padding:17px 30px;border-radius:999px;text-decoration:none;" style-hover="background:#3d6049;">Começar no WhatsApp <span style="font-size:20px;line-height:1;">→</span></a>
+        <div style="font-size:14px;color:#7d8a80;margin-top:16px;">Você começa a conversa. Nunca o contrário.</div>
+      </div>
+
+      <!-- chat mock -->
+      <div style="background:#e4ede2;border-radius:24px;padding:24px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 50px -34px rgba(34,48,42,0.5);">
+        <div style="align-self:flex-start;max-width:84%;background:#fff;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#2f3d34;box-shadow:0 1px 2px rgba(34,48,42,0.06);">Oi! Eu sou o FinEd. Quando você quiser, posso te mostrar pra onde foi o seu dinheiro este mês — com os seus dados reais, sem digitar nada.</div>
+        <div style="align-self:flex-end;max-width:78%;background:#cddcc4;border-radius:16px;border-top-right-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#35402f;">quanto eu gastei com delivery esse mês?</div>
+        <div style="align-self:flex-start;max-width:86%;background:#fff;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#2f3d34;box-shadow:0 1px 2px rgba(34,48,42,0.06);">Você gastou <strong style="font-weight:600;">R$ 420</strong> com delivery em junho — cerca de 18% acima da sua média. Mas olha só: no geral você <strong style="font-weight:600;">guardou R$ 320 a mais</strong> que no mês passado. 🌱</div>
+        <div style="align-self:flex-start;max-width:86%;background:#fff;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#2f3d34;box-shadow:0 1px 2px rgba(34,48,42,0.06);">Achei também uma assinatura de <strong style="font-weight:600;">R$ 34,90</strong> sem uso há 5 meses. Quer ver onde mais dá pra respirar?</div>
+      </div>
+    </div>
+
+    <!-- trust strip -->
+    <div style="display:flex;align-items:center;justify-content:center;gap:44px;flex-wrap:wrap;padding:24px 72px;border-top:1px solid #e2e7dd;border-bottom:1px solid #e2e7dd;background:#f6f7f3;font-size:15px;font-weight:500;color:#5f6e64;">
+      <span>Conexão regulada pelo Banco Central</span><span style="color:#b8c4b2;">•</span><span>Não vendemos os seus dados</span><span style="color:#b8c4b2;">•</span><span>Não é crédito</span>
+    </div>
+
+    <!-- how it works — timeline -->
+    <div style="padding:84px 72px;">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:36px;letter-spacing:-0.025em;margin:0 0 48px;">Como funciona</h2>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;padding-bottom:36px;border-left:2px solid #d3ddcc;margin-left:18px;padding-left:34px;position:relative;">
+          <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;">1</div>
+          <div style="grid-column:2;"><h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Você inicia a conversa</h3><p style="font-size:16px;line-height:1.6;color:#4c5a51;margin:0;max-width:560px;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem. A iniciativa é sempre sua — a gente nunca aparece sem ser chamado.</p></div>
+        </div>
+        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;padding-bottom:36px;border-left:2px solid #d3ddcc;margin-left:18px;padding-left:34px;position:relative;">
+          <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;">2</div>
+          <div style="grid-column:2;"><h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Conecta as contas com um toque</h3><p style="font-size:16px;line-height:1.6;color:#4c5a51;margin:0;max-width:560px;">Pelo Open Finance, regulado pelo Banco Central. Sem digitar nada e sem compartilhar a sua senha — só o histórico de transações.</p></div>
+        </div>
+        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;border-left:2px solid transparent;margin-left:18px;padding-left:34px;position:relative;">
+          <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#4f7a5f;color:#f6f7f3;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;">3</div>
+          <div style="grid-column:2;"><h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Pergunta o que quiser</h3><p style="font-size:16px;line-height:1.6;color:#4c5a51;margin:0;max-width:560px;">Saldo, gastos por categoria, comparação entre meses, assinaturas esquecidas. O FinEd explica com os seus números reais — e sempre te deixa decidir o próximo passo.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- why trust — promessas -->
+    <div style="padding:84px 72px;background:#e4ede2;">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:36px;letter-spacing:-0.025em;margin:0 0 12px;">As nossas promessas</h2>
+      <p style="font-size:17px;color:#5f6e64;margin:0 0 48px;max-width:540px;">Confiança não se pede, se mostra. Aqui está tudo, sem letra miúda.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div style="background:#f6f7f3;border-radius:16px;padding:28px 30px;"><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Você sabe com quem fala</h3><p style="font-size:15.5px;line-height:1.6;color:#4c5a51;margin:0;">O FinEd é uma marca independente e transparente. Nada de mensagem disfarçada do seu banco.</p></div>
+        <div style="background:#f6f7f3;border-radius:16px;padding:28px 30px;"><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Conexão regulada, não invasiva</h3><p style="font-size:15.5px;line-height:1.6;color:#4c5a51;margin:0;">Agregador de Open Finance regulado pelo Banco Central. Vemos transações — nunca o seu login ou senha.</p></div>
+        <div style="background:#f6f7f3;border-radius:16px;padding:28px 30px;"><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Os seus dados são seus</h3><p style="font-size:15.5px;line-height:1.6;color:#4c5a51;margin:0;">Não vendemos dados nem intermediamos crédito. Desconecte e apague tudo quando quiser, conforme a LGPD.</p></div>
+        <div style="background:#f6f7f3;border-radius:16px;padding:28px 30px;"><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Sem julgamento</h3><p style="font-size:15.5px;line-height:1.6;color:#4c5a51;margin:0;">Nada de “você gastou demais”. Números com contexto, para você crescer no seu tempo.</p></div>
+      </div>
+    </div>
+
+    <!-- does / doesn't -->
+    <div style="padding:84px 72px;">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:36px;letter-spacing:-0.025em;margin:0 0 48px;">O que o FinEd faz — e o que não faz</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;">
+        <div>
+          <div style="font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#4f7a5f;margin-bottom:22px;">O FinEd faz</div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#2f3d34;">Mostra para onde vai o seu dinheiro, com os seus dados reais</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#2f3d34;">Explica o que está acontecendo, sem jargão</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#2f3d34;">Aponta assinaturas esquecidas e mudanças no mês</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#4f7a5f;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#2f3d34;">Responde quando você pergunta — no seu tempo</span></div>
+          </div>
+        </div>
+        <div style="background:#eef2ea;border-radius:18px;padding:34px 36px;">
+          <div style="font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3d6049;margin-bottom:22px;">O FinEd não faz</div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#4c5a51;">Não vende os seus dados</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#4c5a51;">Não oferece nem recomenda crédito</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#4c5a51;">Não manda mensagem sem você pedir</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#a08b5f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#4c5a51;">Não te julga pelos seus gastos</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- final cta -->
+    <div style="padding:88px 72px;background:#e0e9dc;display:grid;grid-template-columns:1.2fr 0.8fr;gap:56px;align-items:center;">
+      <div>
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:42px;line-height:1.08;letter-spacing:-0.03em;margin:0 0 20px;text-wrap:balance;">A primeira conversa começa quando você quiser.</h2>
+        <p style="font-size:18px;line-height:1.6;color:#4c5a51;margin:0 0 34px;max-width:440px;">Sem custo para começar e sem cobrança disfarçada. Você manda a primeira mensagem — o FinEd caminha com você a partir daí, no seu ritmo.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:18px;padding:17px 32px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:20px;line-height:1;">→</span></a>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:16px;background:#f6f7f3;border-radius:20px;padding:30px;">
+        <div data-qr="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="width:168px;height:168px;"></div>
+        <span style="font-size:14px;font-weight:500;color:#5f6e64;text-align:center;line-height:1.5;">Aponte a câmera do<br>seu celular para começar</span>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div style="padding:30px 72px;background:#22302a;color:#a9b6a9;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;">
+      <span style="display:inline-flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-size:18px;font-weight:700;color:#f2f5ee;"><svg width="26" height="26" viewBox="0 0 64 64" fill="none"><path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#8fb397"/><path d="M32 44 C 32 36, 32 32, 32 28" stroke="#22302a" stroke-width="3.2" stroke-linecap="round"/><path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#22302a"/><path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#3d6049"/></svg>Fin<span style="color:#8fb397;">Ed</span></span>
+      <span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span>
+    </div>
+
+  </div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start;justify-content:center;padding:64px 56px 96px;background:#dcd7ca;font-family:'Hanken Grotesk',-apple-system,sans-serif;">
+
+  <div style="width:100%;text-align:center;margin-bottom:-24px;">
+    <div style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#6b5f50;font-weight:600;letter-spacing:0.02em;">Turn 2 — Explorações de identidade visual</div>
+  </div>
+
+  <!-- ============ OPTION 2A — CRESCIMENTO SERENO (SAGE) ============ -->
+  <div id="2a" style="display:flex;flex-direction:column;gap:18px;">
+    <div style="display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+      <span style="display:inline-flex;align-items:center;justify-content:center;background:#3d6049;color:#f2f5ee;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">2a</span>
+      <span style="font-size:14px;color:#5f6e64;font-weight:500;">Crescimento sereno — verde-sálvia humanista</span>
+    </div>
+
+    <div style="width:1080px;background:#f6f7f3;color:#22302a;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(34,48,42,0.4);font-family:'Hanken Grotesk',sans-serif;">
+      <!-- nav -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:24px 56px;border-bottom:1px solid #e2e7dd;">
+        <div style="font-family:'Bricolage Grotesque',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.02em;">Fin<span style="color:#4f7a5f;">Ed</span></div>
+        <div style="display:flex;align-items:center;gap:28px;font-size:14.5px;color:#5f6e64;font-weight:500;">
+          <span>Como funciona</span><span>Por que confiar</span>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="background:#4f7a5f;color:#f6f7f3;font-weight:600;padding:10px 18px;border-radius:999px;text-decoration:none;">Começar no WhatsApp</a>
+        </div>
+      </div>
+      <!-- hero -->
+      <div style="display:grid;grid-template-columns:1fr 0.85fr;gap:48px;align-items:center;padding:72px 56px;">
+        <div>
+          <div style="display:inline-flex;align-items:center;gap:8px;background:#e4ede2;color:#3d6049;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:24px;">Um passo de cada vez</div>
+          <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:52px;line-height:1.05;letter-spacing:-0.03em;margin:0 0 22px;text-wrap:balance;">O seu dinheiro cresce quando você entende.</h1>
+          <p style="font-size:18px;line-height:1.6;color:#4c5a51;margin:0 0 30px;max-width:420px;">O FinEd conecta as suas contas e te explica, com os seus dados reais, o que está acontecendo — no seu ritmo, sem julgamento.</p>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;text-decoration:none;" style-hover="background:#3d6049;">Começar no WhatsApp <span style="font-size:19px;">→</span></a>
+          <div style="font-size:13.5px;color:#7d8a80;margin-top:14px;">Você começa a conversa. Nunca o contrário.</div>
+        </div>
+        <div style="background:#fff;border:1px solid #e6ebe1;border-radius:20px;padding:28px;box-shadow:0 20px 44px -30px rgba(34,48,42,0.4);">
+          <div style="display:flex;align-items:center;gap:9px;margin-bottom:18px;"><span style="width:9px;height:9px;border-radius:50%;background:#4f7a5f;"></span><span style="font-size:13.5px;font-weight:600;color:#5f6e64;">FinEd</span></div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:600;line-height:1.35;margin-bottom:14px;">Você guardou R$ 320 a mais que no mês passado. 🌱</div>
+          <p style="font-size:15px;line-height:1.6;color:#4c5a51;margin:0 0 18px;">Boa parte veio de gastos menores com delivery. Quer que eu te mostre onde mais dá pra respirar?</p>
+          <div style="display:flex;gap:8px;align-items:flex-end;height:66px;">
+            <div style="flex:1;background:#e4ede2;border-radius:6px;height:40%;"></div>
+            <div style="flex:1;background:#c9dcc7;border-radius:6px;height:58%;"></div>
+            <div style="flex:1;background:#8fb397;border-radius:6px;height:76%;"></div>
+            <div style="flex:1;background:#4f7a5f;border-radius:6px;height:100%;"></div>
+          </div>
+        </div>
+      </div>
+      <!-- trust strip -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;padding:22px 56px;border-top:1px solid #e2e7dd;border-bottom:1px solid #e2e7dd;background:#eef2ea;font-size:14.5px;font-weight:500;color:#5f6e64;">
+        <span>Regulado pelo Banco Central</span><span style="color:#b8c4b2;">•</span><span>Não vendemos os seus dados</span><span style="color:#b8c4b2;">•</span><span>Não é crédito</span>
+      </div>
+      <!-- how -->
+      <div style="padding:72px 56px;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:32px;letter-spacing:-0.02em;margin:0 0 44px;">Como funciona</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;">
+          <div><div style="width:44px;height:44px;border-radius:14px;background:#e4ede2;color:#3d6049;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px;margin-bottom:16px;">1</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Você inicia a conversa</h3><p style="font-size:15px;line-height:1.6;color:#4c5a51;margin:0;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem quando quiser.</p></div>
+          <div><div style="width:44px;height:44px;border-radius:14px;background:#e4ede2;color:#3d6049;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px;margin-bottom:16px;">2</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Conecta com um toque</h3><p style="font-size:15px;line-height:1.6;color:#4c5a51;margin:0;">Pelo Open Finance regulado pelo Banco Central. Sem digitar nada, sem senha.</p></div>
+          <div><div style="width:44px;height:44px;border-radius:14px;background:#e4ede2;color:#3d6049;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px;margin-bottom:16px;">3</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Pergunta o que quiser</h3><p style="font-size:15px;line-height:1.6;color:#4c5a51;margin:0;">O FinEd explica com os seus números reais e te deixa decidir o próximo passo.</p></div>
+        </div>
+      </div>
+      <!-- cta -->
+      <div style="padding:64px 56px;background:#e4ede2;text-align:center;">
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:34px;letter-spacing:-0.02em;margin:0 0 16px;text-wrap:balance;">Comece quando você quiser.</h2>
+        <p style="font-size:17px;color:#4c5a51;margin:0 auto 28px;max-width:420px;">A primeira conversa não custa nada — e nunca vira uma cobrança disfarçada.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#4f7a5f;color:#f6f7f3;font-weight:600;font-size:17px;padding:16px 30px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:19px;">→</span></a>
+      </div>
+      <div style="padding:24px 56px;background:#22302a;color:#a9b6a9;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;"><span style="font-family:'Bricolage Grotesque',sans-serif;font-size:17px;font-weight:700;color:#f2f5ee;">Fin<span style="color:#8fb397;">Ed</span></span><span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span></div>
+    </div>
+  </div>
+
+  <!-- ============ OPTION 2B — PAPEL & TINTA (EDITORIAL) ============ -->
+  <div id="2b" style="display:flex;flex-direction:column;gap:18px;">
+    <div style="display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+      <span style="display:inline-flex;align-items:center;justify-content:center;background:#1e2a28;color:#f4efe6;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">2b</span>
+      <span style="font-size:14px;color:#6d6355;font-weight:500;">Papel &amp; tinta — editorial serifado</span>
+    </div>
+
+    <div style="width:1080px;background:#f4efe6;color:#1e2a28;border-radius:8px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(30,42,40,0.4);font-family:'Hanken Grotesk',sans-serif;">
+      <!-- nav -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:26px 60px;border-bottom:1px solid #ddd3c2;">
+        <div style="font-family:'Newsreader',serif;font-size:26px;font-weight:600;font-style:italic;">FinEd</div>
+        <div style="display:flex;align-items:center;gap:30px;font-size:13px;letter-spacing:0.02em;color:#6d6355;font-weight:500;">
+          <span>Como funciona</span><span>Por que confiar</span>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="border:1px solid #1e2a28;color:#1e2a28;font-weight:600;padding:10px 18px;border-radius:2px;text-decoration:none;">Começar no WhatsApp</a>
+        </div>
+      </div>
+      <!-- hero -->
+      <div style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:center;padding:84px 60px;">
+        <div>
+          <div style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#bb6b34;font-weight:600;margin-bottom:26px;">Assistente de finanças no WhatsApp</div>
+          <h1 style="font-family:'Newsreader',serif;font-weight:500;font-size:60px;line-height:1.02;letter-spacing:-0.01em;margin:0 0 26px;text-wrap:balance;">Entenda o seu próprio dinheiro.</h1>
+          <p style="font-family:'Newsreader',serif;font-size:21px;line-height:1.55;color:#4a463c;margin:0 0 34px;max-width:440px;font-weight:400;">Com os seus dados reais, o FinEd te mostra o que está acontecendo com as suas finanças. Quando você entende, fica mais fácil mudar.</p>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#1e2a28;color:#f4efe6;font-weight:600;font-size:16px;padding:16px 28px;border-radius:3px;text-decoration:none;">Começar no WhatsApp <span>→</span></a>
+          <div style="font-size:13px;color:#8a8071;margin-top:16px;">Você começa a conversa. A gente nunca manda mensagem sem você pedir.</div>
+        </div>
+        <div style="border-left:2px solid #1e2a28;padding-left:32px;">
+          <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#bb6b34;font-weight:600;margin-bottom:16px;">Junho, em resumo</div>
+          <p style="font-family:'Newsreader',serif;font-size:26px;line-height:1.35;margin:0 0 20px;font-weight:400;">Você movimentou <em style="font-style:italic;color:#bb6b34;">R$ 4.280</em> este mês, entre mercado e moradia.</p>
+          <div style="height:1px;background:#ddd3c2;margin:20px 0;"></div>
+          <p style="font-size:15px;line-height:1.6;color:#4a463c;margin:0;">3 assinaturas (R$ 71/mês) parecem sem uso recente. Quer ver de perto?</p>
+        </div>
+      </div>
+      <!-- trust strip -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;border-top:1px solid #ddd3c2;border-bottom:1px solid #ddd3c2;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:#6d6355;">
+        <span style="padding:20px 40px;">Regulado pelo Banco Central</span><span style="padding:20px 40px;border-left:1px solid #ddd3c2;">Não vendemos dados</span><span style="padding:20px 40px;border-left:1px solid #ddd3c2;">Não é crédito</span>
+      </div>
+      <!-- how -->
+      <div style="padding:84px 60px;">
+        <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:36px;margin:0 0 48px;">Como funciona</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;">
+          <div style="border-top:2px solid #1e2a28;padding-top:18px;"><div style="font-family:'Newsreader',serif;font-size:15px;color:#bb6b34;font-weight:600;margin-bottom:12px;">i.</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Você inicia a conversa</h3><p style="font-size:15px;line-height:1.6;color:#4a463c;margin:0;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem quando quiser.</p></div>
+          <div style="border-top:2px solid #1e2a28;padding-top:18px;"><div style="font-family:'Newsreader',serif;font-size:15px;color:#bb6b34;font-weight:600;margin-bottom:12px;">ii.</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Conecta com um toque</h3><p style="font-size:15px;line-height:1.6;color:#4a463c;margin:0;">Pelo Open Finance regulado pelo Banco Central. Sem digitar nada, sem senha.</p></div>
+          <div style="border-top:2px solid #1e2a28;padding-top:18px;"><div style="font-family:'Newsreader',serif;font-size:15px;color:#bb6b34;font-weight:600;margin-bottom:12px;">iii.</div><h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Pergunta o que quiser</h3><p style="font-size:15px;line-height:1.6;color:#4a463c;margin:0;">O FinEd explica com os seus números reais e te deixa decidir o próximo passo.</p></div>
+        </div>
+      </div>
+      <!-- cta -->
+      <div style="padding:76px 60px;background:#1e2a28;color:#f4efe6;text-align:center;">
+        <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:40px;line-height:1.1;margin:0 0 18px;text-wrap:balance;">A clareza começa quando você quiser.</h2>
+        <p style="font-family:'Newsreader',serif;font-size:18px;color:#c8c0b0;margin:0 auto 30px;max-width:420px;">A primeira conversa não custa nada — e nunca vira uma cobrança disfarçada.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#bb6b34;color:#f4efe6;font-weight:600;font-size:16px;padding:16px 30px;border-radius:3px;text-decoration:none;">Começar no WhatsApp <span>→</span></a>
+      </div>
+      <div style="padding:24px 60px;background:#16201e;color:#8a9088;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;"><span style="font-family:'Newsreader',serif;font-style:italic;font-size:18px;color:#f4efe6;">FinEd</span><span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span></div>
+    </div>
+  </div>
+
+  <!-- ============ OPTION 2C — CONFIANÇA CLARA (TEAL) ============ -->
+  <div id="2c" style="display:flex;flex-direction:column;gap:18px;">
+    <div style="display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+      <span style="display:inline-flex;align-items:center;justify-content:center;background:#245f5d;color:#eef6f5;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">2c</span>
+      <span style="font-size:14px;color:#5a6b70;font-weight:500;">Confiança clara — teal sereno, moderno</span>
+    </div>
+
+    <div style="width:1080px;background:#f4f7f7;color:#1e2a30;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(30,42,48,0.4);font-family:'Manrope',sans-serif;">
+      <!-- nav -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 56px;background:#fff;border-bottom:1px solid #e5eded;">
+        <div style="font-family:'Manrope',sans-serif;font-size:23px;font-weight:800;letter-spacing:-0.03em;">Fin<span style="color:#2f7d7a;">Ed</span></div>
+        <div style="display:flex;align-items:center;gap:28px;font-size:14.5px;color:#5a6b70;font-weight:600;">
+          <span>Como funciona</span><span>Por que confiar</span>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="background:#2f7d7a;color:#fff;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none;">Começar no WhatsApp</a>
+        </div>
+      </div>
+      <!-- hero -->
+      <div style="display:grid;grid-template-columns:1fr 0.9fr;gap:48px;align-items:center;padding:72px 56px;background:#fff;">
+        <div>
+          <div style="display:inline-flex;align-items:center;gap:8px;background:#e2f0ef;color:#245f5d;font-size:13px;font-weight:700;padding:7px 14px;border-radius:8px;margin-bottom:24px;">Claro. Seguro. No seu ritmo.</div>
+          <h1 style="font-family:'Manrope',sans-serif;font-weight:800;font-size:52px;line-height:1.04;letter-spacing:-0.035em;margin:0 0 22px;text-wrap:balance;">Enxergue o seu dinheiro com clareza.</h1>
+          <p style="font-size:18px;line-height:1.6;color:#4e5f65;margin:0 0 30px;max-width:420px;">O FinEd conecta as suas contas e te explica, com os seus dados reais, o que está acontecendo com as suas finanças. Sem jargão, sem julgamento.</p>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#2f7d7a;color:#fff;font-weight:700;font-size:17px;padding:16px 28px;border-radius:12px;text-decoration:none;" style-hover="background:#245f5d;">Começar no WhatsApp <span style="font-size:19px;">→</span></a>
+          <div style="font-size:13.5px;color:#8098a0;margin-top:14px;">Você começa a conversa. Nunca o contrário.</div>
+        </div>
+        <div style="background:#f4f7f7;border:1px solid #e0eaea;border-radius:18px;padding:26px;">
+          <div style="display:flex;align-items:center;gap:9px;margin-bottom:18px;"><span style="width:9px;height:9px;border-radius:50%;background:#2f7d7a;"></span><span style="font-size:13.5px;font-weight:700;color:#5a6b70;">FinEd</span></div>
+          <div style="background:#fff;border-radius:12px;padding:16px 18px;margin-bottom:12px;font-size:15px;line-height:1.5;color:#2b3940;box-shadow:0 1px 2px rgba(30,42,48,0.05);">Você movimentou <strong style="font-weight:700;">R$ 4.280</strong> em junho. Mercado e moradia lideraram.</div>
+          <div style="background:#e2f0ef;border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.5;color:#245f5d;"><strong style="font-weight:700;">3 assinaturas</strong> (R$ 71/mês) parecem sem uso. Quer ver de perto?</div>
+        </div>
+      </div>
+      <!-- trust strip -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;padding:22px 56px;border-top:1px solid #e5eded;border-bottom:1px solid #e5eded;background:#eef4f4;font-size:14.5px;font-weight:600;color:#5a6b70;">
+        <span>Regulado pelo Banco Central</span><span style="color:#b2c6c6;">•</span><span>Não vendemos os seus dados</span><span style="color:#b2c6c6;">•</span><span>Não é crédito</span>
+      </div>
+      <!-- how -->
+      <div style="padding:72px 56px;">
+        <h2 style="font-family:'Manrope',sans-serif;font-weight:800;font-size:32px;letter-spacing:-0.03em;margin:0 0 44px;">Como funciona</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+          <div style="background:#fff;border:1px solid #e5eded;border-radius:16px;padding:26px;"><div style="width:40px;height:40px;border-radius:10px;background:#e2f0ef;color:#245f5d;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;margin-bottom:16px;">1</div><h3 style="font-size:17px;font-weight:700;margin:0 0 8px;">Você inicia a conversa</h3><p style="font-size:14.5px;line-height:1.6;color:#4e5f65;margin:0;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem quando quiser.</p></div>
+          <div style="background:#fff;border:1px solid #e5eded;border-radius:16px;padding:26px;"><div style="width:40px;height:40px;border-radius:10px;background:#e2f0ef;color:#245f5d;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;margin-bottom:16px;">2</div><h3 style="font-size:17px;font-weight:700;margin:0 0 8px;">Conecta com um toque</h3><p style="font-size:14.5px;line-height:1.6;color:#4e5f65;margin:0;">Pelo Open Finance regulado pelo Banco Central. Sem digitar nada, sem senha.</p></div>
+          <div style="background:#fff;border:1px solid #e5eded;border-radius:16px;padding:26px;"><div style="width:40px;height:40px;border-radius:10px;background:#e2f0ef;color:#245f5d;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;margin-bottom:16px;">3</div><h3 style="font-size:17px;font-weight:700;margin:0 0 8px;">Pergunta o que quiser</h3><p style="font-size:14.5px;line-height:1.6;color:#4e5f65;margin:0;">O FinEd explica com os seus números reais e te deixa decidir o próximo passo.</p></div>
+        </div>
+      </div>
+      <!-- cta -->
+      <div style="padding:64px 56px;background:#245f5d;color:#eef6f5;text-align:center;">
+        <h2 style="font-family:'Manrope',sans-serif;font-weight:800;font-size:34px;letter-spacing:-0.03em;margin:0 0 16px;text-wrap:balance;">Pronto para ver com clareza?</h2>
+        <p style="font-size:17px;color:#bcd6d4;margin:0 auto 28px;max-width:420px;">A primeira conversa não custa nada — e nunca vira uma cobrança disfarçada.</p>
+        <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#fff;color:#245f5d;font-weight:700;font-size:17px;padding:16px 30px;border-radius:12px;text-decoration:none;">Começar no WhatsApp <span style="font-size:19px;">→</span></a>
+      </div>
+      <div style="padding:24px 56px;background:#1e2a30;color:#8fa3a6;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;"><span style="font-family:'Manrope',sans-serif;font-size:17px;font-weight:800;color:#eef6f5;">Fin<span style="color:#4fb0ab;">Ed</span></span><span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span></div>
+    </div>
+  </div>
+
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:72px;align-items:flex-start;justify-content:center;padding:64px 56px 120px;background:#e4ddd0;font-family:'Hanken Grotesk',-apple-system,sans-serif;min-height:100vh;">
+
+  <div style="width:100%;text-align:center;margin-bottom:-24px;">
+    <div style="font-size:15px;color:#6b5f50;font-weight:600;">Turn 1 — Direção escolhida (terrosa quente)</div>
+  </div>
+
+  <!-- ============ OPTION 1B — CONVERSATIONAL ============ -->
+  <div id="1b" style="display:flex;flex-direction:column;gap:18px;">
+    <div style="display:flex;align-items:baseline;gap:14px;padding-left:4px;">
+      <span style="display:inline-flex;align-items:center;justify-content:center;background:#342c22;color:#f7f3ec;font-weight:700;font-size:14px;letter-spacing:0.04em;padding:5px 12px;border-radius:999px;">1b</span>
+      <span style="font-size:14px;color:#6b5f50;font-weight:500;">Landing principal</span>
+    </div>
+
+    <div style="width:1240px;background:#f7f3ec;color:#342c22;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(52,44,34,0.4);">
+
+      <!-- top bar -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:26px 80px;background:#efe3d5;border-bottom:1px solid #e3d2bd;">
+        <div style="font-size:23px;font-weight:700;letter-spacing:-0.02em;">Fin<span style="color:#b5673f;">Ed</span></div>
+        <div style="display:flex;align-items:center;gap:34px;font-size:15px;color:#6b5f50;font-weight:500;">
+          <span>Como funciona</span>
+          <span>Por que confiar</span>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:8px;background:#b5673f;color:#fdfbf6;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none;">Começar no WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- hero -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:76px 80px;background:#efe3d5;">
+        <div>
+          <div style="display:inline-flex;align-items:center;gap:8px;background:#e3d2bd;color:#9a522f;font-size:13px;font-weight:600;letter-spacing:0.04em;padding:7px 14px;border-radius:999px;margin-bottom:26px;">Conversa, não planilha</div>
+          <h1 style="font-weight:700;font-size:56px;line-height:1.06;letter-spacing:-0.025em;margin:0 0 24px;text-wrap:balance;">O seu dinheiro, explicado em uma conversa.</h1>
+          <p style="font-size:19px;line-height:1.6;color:#5b5043;margin:0 0 34px;max-width:440px;">Pergunte como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.</p>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#b5673f;color:#fdfbf6;font-weight:600;font-size:18px;padding:17px 30px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:20px;line-height:1;">→</span></a>
+          <div style="font-size:14px;color:#8a7d6c;margin-top:16px;">Você começa a conversa. Nunca o contrário.</div>
+        </div>
+
+        <!-- chat mock -->
+        <div style="background:#e7ddcb;border-radius:24px;padding:24px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 50px -34px rgba(52,44,34,0.5);">
+          <div style="align-self:flex-start;max-width:82%;background:#fdfbf6;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#3f372c;box-shadow:0 1px 2px rgba(52,44,34,0.06);">Oi! Eu sou o FinEd. Quando você quiser, posso te mostrar pra onde foi o seu dinheiro este mês — com os seus dados reais, sem digitar nada.</div>
+          <div style="align-self:flex-end;max-width:78%;background:#e6c9a8;border-radius:16px;border-top-right-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#4a3d2c;">quanto eu gastei com delivery esse mês?</div>
+          <div style="align-self:flex-start;max-width:84%;background:#fdfbf6;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#3f372c;box-shadow:0 1px 2px rgba(52,44,34,0.06);">Você gastou <strong style="font-weight:600;">R$ 420</strong> com delivery em junho — cerca de 18% acima da sua média dos últimos 3 meses. Quer ver como isso se compara com o resto do mês?</div>
+          <div style="align-self:flex-start;max-width:84%;background:#fdfbf6;border-radius:16px;border-top-left-radius:5px;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#3f372c;box-shadow:0 1px 2px rgba(52,44,34,0.06);">Ah, e achei uma assinatura de <strong style="font-weight:600;">R$ 34,90</strong> cobrada há 5 meses que parece sem uso. Quer dar uma olhada?</div>
+        </div>
+      </div>
+
+      <!-- trust strip -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;padding:24px 80px;border-top:1px solid #e3d2bd;border-bottom:1px solid #e3d9c8;background:#f7f3ec;font-size:15px;font-weight:500;color:#6b5f50;">
+        <span>Conexão regulada pelo Banco Central</span>
+        <span style="color:#cdbfa6;">•</span>
+        <span>Não vendemos os seus dados</span>
+        <span style="color:#cdbfa6;">•</span>
+        <span>Não é crédito</span>
+      </div>
+
+      <!-- how it works — timeline -->
+      <div style="padding:84px 80px;">
+        <h2 style="font-weight:700;font-size:36px;letter-spacing:-0.02em;margin:0 0 48px;">Como funciona</h2>
+        <div style="display:flex;flex-direction:column;gap:0;">
+          <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;padding-bottom:36px;border-left:2px solid #e3d2bd;margin-left:18px;padding-left:34px;position:relative;">
+            <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#b5673f;color:#fdfbf6;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;">1</div>
+            <div style="grid-column:2;">
+              <h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Você inicia a conversa</h3>
+              <p style="font-size:16px;line-height:1.6;color:#5b5043;margin:0;max-width:560px;">Adiciona o FinEd no WhatsApp e manda a primeira mensagem. A iniciativa é sempre sua — a gente nunca aparece sem ser chamado.</p>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;padding-bottom:36px;border-left:2px solid #e3d2bd;margin-left:18px;padding-left:34px;position:relative;">
+            <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#b5673f;color:#fdfbf6;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;">2</div>
+            <div style="grid-column:2;">
+              <h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Conecta as contas com um toque</h3>
+              <p style="font-size:16px;line-height:1.6;color:#5b5043;margin:0;max-width:560px;">Pelo Open Finance, regulado pelo Banco Central. Sem digitar nada e sem compartilhar a sua senha — só o histórico de transações.</p>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;border-left:2px solid transparent;margin-left:18px;padding-left:34px;position:relative;">
+            <div style="position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:#b5673f;color:#fdfbf6;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;">3</div>
+            <div style="grid-column:2;">
+              <h3 style="font-size:20px;font-weight:600;margin:0 0 8px;">Pergunta o que quiser</h3>
+              <p style="font-size:16px;line-height:1.6;color:#5b5043;margin:0;max-width:560px;">Saldo, gastos por categoria, comparação entre meses, assinaturas esquecidas. O FinEd explica com os seus números reais — e sempre te deixa decidir o próximo passo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- why trust — promessas -->
+      <div style="padding:84px 80px;background:#efe3d5;">
+        <h2 style="font-weight:700;font-size:36px;letter-spacing:-0.02em;margin:0 0 12px;">As nossas promessas</h2>
+        <p style="font-size:17px;color:#6b5f50;margin:0 0 48px;max-width:540px;">Confiança não se pede, se mostra. Aqui está tudo, sem letra miúda.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div style="background:#fdfbf6;border-radius:16px;padding:28px 30px;">
+            <h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Você sabe com quem fala</h3>
+            <p style="font-size:15.5px;line-height:1.6;color:#5b5043;margin:0;">O FinEd é uma marca independente e transparente. Nada de mensagem disfarçada do seu banco.</p>
+          </div>
+          <div style="background:#fdfbf6;border-radius:16px;padding:28px 30px;">
+            <h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Conexão regulada, não invasiva</h3>
+            <p style="font-size:15.5px;line-height:1.6;color:#5b5043;margin:0;">Agregador de Open Finance regulado pelo Banco Central. Vemos transações — nunca o seu login ou senha.</p>
+          </div>
+          <div style="background:#fdfbf6;border-radius:16px;padding:28px 30px;">
+            <h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Os seus dados são seus</h3>
+            <p style="font-size:15.5px;line-height:1.6;color:#5b5043;margin:0;">Não vendemos dados nem intermediamos crédito. Desconecte e apague tudo quando quiser, conforme a LGPD.</p>
+          </div>
+          <div style="background:#fdfbf6;border-radius:16px;padding:28px 30px;">
+            <h3 style="font-size:18px;font-weight:600;margin:0 0 8px;">Sem julgamento</h3>
+            <p style="font-size:15.5px;line-height:1.6;color:#5b5043;margin:0;">Nada de “você gastou demais”. Números com contexto, nunca como sentença.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- does / doesn't -->
+      <div style="padding:84px 80px;">
+        <h2 style="font-weight:700;font-size:36px;letter-spacing:-0.02em;margin:0 0 48px;">O que o FinEd faz — e o que não faz</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;">
+          <div>
+            <div style="font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#5f7355;margin-bottom:22px;">O FinEd faz</div>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#5f7355;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#3f372c;">Mostra para onde vai o seu dinheiro, com os seus dados reais</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#5f7355;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#3f372c;">Explica o que está acontecendo, sem jargão</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#5f7355;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#3f372c;">Aponta assinaturas esquecidas e mudanças no mês</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#5f7355;font-weight:700;font-size:18px;line-height:1.5;">✓</span><span style="font-size:16px;line-height:1.55;color:#3f372c;">Responde quando você pergunta — no seu tempo</span></div>
+            </div>
+          </div>
+          <div style="background:#f3ecdd;border-radius:18px;padding:34px 36px;">
+            <div style="font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#9a522f;margin-bottom:22px;">O FinEd não faz</div>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#b5673f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#5b5043;">Não vende os seus dados</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#b5673f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#5b5043;">Não oferece nem recomenda crédito</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#b5673f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#5b5043;">Não manda mensagem sem você pedir</span></div>
+              <div style="display:flex;gap:14px;align-items:flex-start;"><span style="color:#b5673f;font-weight:600;font-size:18px;line-height:1.45;">✕</span><span style="font-size:16px;line-height:1.55;color:#5b5043;">Não te julga pelos seus gastos</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- final cta -->
+      <div style="padding:88px 80px;background:#ecdcc9;display:grid;grid-template-columns:1.2fr 0.8fr;gap:56px;align-items:center;">
+        <div>
+          <h2 style="font-weight:700;font-size:42px;line-height:1.1;letter-spacing:-0.025em;margin:0 0 20px;text-wrap:balance;">A primeira conversa começa quando você quiser.</h2>
+          <p style="font-size:18px;line-height:1.6;color:#5b5043;margin:0 0 34px;max-width:440px;">Sem custo para começar e sem cobrança disfarçada. Você manda a primeira mensagem — o FinEd faz o resto, no seu ritmo.</p>
+          <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="display:inline-flex;align-items:center;gap:10px;background:#b5673f;color:#fdfbf6;font-weight:600;font-size:18px;padding:17px 32px;border-radius:999px;text-decoration:none;">Começar no WhatsApp <span style="font-size:20px;line-height:1;">→</span></a>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:16px;background:#fdfbf6;border-radius:20px;padding:30px;">
+          <div data-qr="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd" style="width:168px;height:168px;"></div>
+          <span style="font-size:14px;font-weight:500;color:#6b5f50;text-align:center;line-height:1.5;">Aponte a câmera do<br>seu celular para começar</span>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <div style="padding:30px 80px;background:#342c22;color:#cdbfa6;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;">
+        <span style="font-size:18px;font-weight:700;color:#f7f3ec;">Fin<span style="color:#d68a5f;">Ed</span></span>
+        <span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const draw = () => {
+      if (!window.QRCode) { this._t = setTimeout(draw, 120); return; }
+      document.querySelectorAll('[data-qr]').forEach((c) => {
+        if (c.dataset.qrDone) return;
+        try {
+          new window.QRCode(c, {
+            text: c.getAttribute('data-qr'),
+            width: 168, height: 168,
+            colorDark: '#342c22', colorLight: '#fdfbf6',
+            correctLevel: window.QRCode.CorrectLevel.M
+          });
+          c.dataset.qrDone = '1';
+        } catch (e) {}
+      });
+    };
+    draw();
+  }
+  componentWillUnmount() { if (this._t) clearTimeout(this._t); }
+}
+</script>
+</body>
+</html>

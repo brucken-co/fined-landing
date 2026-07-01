@@ -8,6 +8,7 @@
   <meta property="og:title" content="FinEd — O seu dinheiro cresce quando você entende">
   <meta property="og:description" content="Assistente de educação financeira via WhatsApp. Conexão regulada pelo Banco Central, conforme a LGPD.">
   <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo/fined-appicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -89,6 +90,9 @@
       z-index: 100;
     }
     .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
       font-family: var(--font-head);
       font-size: 24px;
       font-weight: 700;
@@ -358,10 +362,13 @@
       font-size: 13px;
     }
     .footer-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
       font-family: var(--font-head);
       font-size: 18px;
       font-weight: 700;
-      color: #a9b6a9;
+      color: #f2f5ee;
     }
     .footer-logo em { font-style: normal; color: var(--green-light); }
 
@@ -374,6 +381,8 @@
       }
       .nav-links { display: none; }
       .btn-sm { font-size: 14px; padding: 9px 16px; }
+      .logo svg { width: 26px; height: 26px; }
+      .logo { font-size: 21px; gap: 9px; }
 
       .hero {
         grid-template-columns: 1fr;
@@ -447,7 +456,15 @@
 
 <!-- HEADER -->
 <header class="header">
-  <div class="logo">Fin<em>Ed</em></div>
+  <div class="logo">
+    <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#4f7a5f"/>
+      <path d="M32 44 C 32 36, 32 32, 32 28" stroke="#f6f7f3" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#f6f7f3"/>
+      <path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#cddcc4"/>
+    </svg>
+    Fin<em>Ed</em>
+  </div>
   <nav class="header-nav">
     <div class="nav-links">
       <a href="#como-funciona">Como funciona</a>
@@ -582,7 +599,15 @@
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="footer-logo">Fin<em>Ed</em></div>
+  <div class="footer-logo">
+    <svg width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M14 6 h36 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-24 l-12 10 v-10 h0 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#8fb397"/>
+      <path d="M32 44 C 32 36, 32 32, 32 28" stroke="#22302a" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M32 31 C 39 31, 45 26, 47 18 C 39 18.5, 33 23, 32 31 Z" fill="#22302a"/>
+      <path d="M32 33 C 26 33, 21 29, 19 22 C 25.5 22.5, 31 26, 32 33 Z" fill="#3d6049"/>
+    </svg>
+    Fin<em>Ed</em>
+  </div>
   <span>Marca independente · Open Finance regulado pelo Banco Central · Conforme a LGPD</span>
 </footer>
 
