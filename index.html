@@ -3,42 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FinEd — O seu dinheiro, explicado em uma conversa</title>
-  <meta name="description" content="Pergunte como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.">
-  <meta property="og:title" content="FinEd — O seu dinheiro, explicado em uma conversa">
+  <title>FinEd — O seu dinheiro cresce quando você entende</title>
+  <meta name="description" content="Converse como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.">
+  <meta property="og:title" content="FinEd — O seu dinheiro cresce quando você entende">
   <meta property="og:description" content="Assistente de educação financeira via WhatsApp. Conexão regulada pelo Banco Central, conforme a LGPD.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js" defer></script>
   <style>
     /* ── Design tokens ── */
     :root {
-      --clay:            #b5673f;
-      --clay-dark:       #9a522f;
-      --clay-light:      #d68a5f;
-      --sage:            #5f7355;
-      --ink:             #342c22;
-      --text-2:          #5b5043;
-      --text-muted:      #6b5f50;
-      --text-muted-lt:   #8a7d6c;
-      --bg-warm:         #efe3d5;
-      --bg-paper:        #f7f3ec;
-      --bg-cta:          #ecdcc9;
-      --card-white:      #fdfbf6;
-      --card-beige:      #f3ecdd;
-      --border:          #e3d9c8;
-      --border-warm:     #e3d2bd;
-      --chat-bg:         #e7ddcb;
-      --bubble-sent:     #e6c9a8;
-      --footer-bg:       #342c22;
+      --accent:          #4f7a5f;
+      --accent-dark:     #3d6049;
+      --green-light:     #8fb397;
+      --tan:             #a08b5f;
+      --ink:             #22302a;
+      --text-body:       #4c5a51;
+      --text-secondary:  #5f6e64;
+      --text-muted:      #7d8a80;
+      --bg-paper:        #f6f7f3;
+      --bg-section:      #eef2ea;
+      --bg-promises:     #e4ede2;
+      --bg-cta:          #e0e9dc;
+      --card-white:      #f6f7f3;
+      --card-green:      #eef2ea;
+      --border:          #e2e7dd;
+      --border-2:        #e6ebe1;
+      --bullet:          #b8c4b2;
+      --bullet-2:        #d3ddcc;
+      --chat-bg:         #e4ede2;
+      --bubble-sent:     #cddcc4;
+      --footer-bg:       #22302a;
+      --font-head:       'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
       --font:            'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     /* ── Reset ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    ::selection { background: #e8d3bf; }
+    ::selection { background: #c9dcc7; }
     html { scroll-behavior: smooth; }
     body {
       font-family: var(--font);
@@ -48,14 +52,14 @@
       line-height: 1.5;
     }
     a { text-decoration: none; }
-    h1, h2, h3 { font-family: var(--font); }
+    h1, h2, h3 { font-family: var(--font-head); }
 
     /* ── Button ── */
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: var(--clay);
+      background: var(--accent);
       color: var(--card-white);
       font-family: var(--font);
       font-weight: 600;
@@ -68,15 +72,15 @@
       line-height: 1;
       white-space: nowrap;
     }
-    .btn:hover { background: var(--clay-dark); }
+    .btn:hover { background: var(--accent-dark); }
     .btn .arrow { font-size: 20px; line-height: 1; }
-    .btn-sm { font-size: 15px; padding: 11px 20px; gap: 8px; }
+    .btn-sm { font-size: 14px; padding: 9px 16px; gap: 6px; }
 
     /* ── Header ── */
     .header {
-      background: var(--bg-warm);
-      border-bottom: 1px solid var(--border-warm);
-      padding: 26px 80px;
+      background: var(--bg-section);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -84,20 +88,28 @@
       top: 0;
       z-index: 100;
     }
-    .logo { font-size: 23px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
-    .logo em { font-style: normal; color: var(--clay); }
+    .logo {
+      font-family: var(--font-head);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .logo em { font-style: normal; color: var(--accent); }
     .header-nav { display: flex; align-items: center; gap: 34px; }
     .nav-links { display: flex; align-items: center; gap: 34px; }
     .nav-links a {
-      font-size: 15px; font-weight: 500; color: var(--text-muted);
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
       transition: color 150ms ease;
     }
     .nav-links a:hover { color: var(--ink); }
 
     /* ── Hero ── */
     .hero {
-      background: var(--bg-warm);
-      padding: 76px 80px;
+      background: var(--bg-section);
+      padding: 76px 72px;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 56px;
@@ -106,31 +118,30 @@
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      background: var(--border-warm);
-      color: var(--clay-dark);
+      background: var(--bg-cta);
+      color: var(--accent-dark);
       font-size: 13px;
       font-weight: 600;
-      letter-spacing: 0.04em;
       padding: 7px 14px;
       border-radius: 999px;
       margin-bottom: 26px;
     }
     .hero h1 {
-      font-size: 56px;
+      font-size: 54px;
       font-weight: 700;
-      line-height: 1.06;
-      letter-spacing: -0.025em;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
       margin-bottom: 24px;
       text-wrap: balance;
     }
     .hero p {
       font-size: 19px;
       line-height: 1.6;
-      color: var(--text-2);
+      color: var(--text-body);
       margin-bottom: 34px;
       max-width: 440px;
     }
-    .microcopy { font-size: 14px; color: var(--text-muted-lt); margin-top: 16px; }
+    .microcopy { font-size: 14px; color: var(--text-muted); margin-top: 16px; }
 
     /* Chat mock */
     .chat {
@@ -140,7 +151,7 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
-      box-shadow: 0 24px 50px -34px rgba(52,44,34,.5);
+      box-shadow: 0 24px 50px -34px rgba(34,48,42,.5);
     }
     .bubble {
       padding: 13px 16px;
@@ -150,11 +161,11 @@
     .bubble-in {
       align-self: flex-start;
       max-width: 84%;
-      background: var(--card-white);
+      background: #ffffff;
       border-radius: 16px;
       border-top-left-radius: 5px;
-      color: #3f372c;
-      box-shadow: 0 1px 2px rgba(52,44,34,.06);
+      color: #2f3d34;
+      box-shadow: 0 1px 2px rgba(34,48,42,.06);
     }
     .bubble-out {
       align-self: flex-end;
@@ -162,44 +173,43 @@
       background: var(--bubble-sent);
       border-radius: 16px;
       border-top-right-radius: 5px;
-      color: #4a3d2c;
+      color: #35402f;
     }
 
     /* ── Trust strip ── */
     .trust {
       background: var(--bg-paper);
-      border-top: 1px solid var(--border-warm);
+      border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
-      padding: 24px 80px;
+      padding: 24px 72px;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 48px;
+      gap: 44px;
       flex-wrap: wrap;
       font-size: 15px;
       font-weight: 500;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
-    .trust-dot { color: #cdbfa6; }
+    .trust-dot { color: var(--bullet); }
 
     /* ── How it works ── */
     .how {
       background: var(--bg-paper);
-      padding: 84px 80px;
+      padding: 84px 72px;
     }
-    .how h2, .promises h2, .donts h2 {
+    .how h2 {
       font-size: 36px;
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
       margin-bottom: 48px;
     }
     .timeline { display: flex; flex-direction: column; }
     .step {
       display: grid;
       grid-template-columns: 64px 1fr;
-      gap: 24px;
       padding-bottom: 36px;
-      border-left: 2px solid var(--border-warm);
+      border-left: 2px solid var(--bullet-2);
       margin-left: 18px;
       padding-left: 34px;
       position: relative;
@@ -212,27 +222,33 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      background: var(--clay);
-      color: var(--card-white);
+      background: var(--accent);
+      color: var(--bg-paper);
       display: flex;
       align-items: center;
       justify-content: center;
+      font-family: var(--font-head);
       font-weight: 700;
       font-size: 15px;
     }
     .step-body { grid-column: 2; }
     .step-body h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
-    .step-body p { font-size: 16px; line-height: 1.6; color: var(--text-2); max-width: 560px; }
+    .step-body p { font-size: 16px; line-height: 1.6; color: var(--text-body); max-width: 560px; }
 
     /* ── Promises ── */
     .promises {
-      background: var(--bg-warm);
-      padding: 84px 80px;
+      background: var(--bg-promises);
+      padding: 84px 72px;
     }
-    .promises h2 { margin-bottom: 12px; }
+    .promises h2 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
     .promises .subtitle {
       font-size: 17px;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       margin-bottom: 48px;
       max-width: 540px;
       line-height: 1.55;
@@ -248,12 +264,18 @@
       padding: 28px 30px;
     }
     .card h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
-    .card p { font-size: 15.5px; line-height: 1.6; color: var(--text-2); }
+    .card p { font-size: 15.5px; line-height: 1.6; color: var(--text-body); }
 
     /* ── Does / Doesn't ── */
     .donts {
       background: var(--bg-paper);
-      padding: 84px 80px;
+      padding: 84px 72px;
+    }
+    .donts h2 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 48px;
     }
     .donts-grid {
       display: grid;
@@ -268,39 +290,39 @@
       text-transform: uppercase;
       margin-bottom: 22px;
     }
-    .list-label.sage { color: var(--sage); }
-    .list-label.clay { color: var(--clay-dark); }
+    .list-label.does { color: var(--accent); }
+    .list-label.doesnt { color: var(--accent-dark); }
     .list-items { display: flex; flex-direction: column; gap: 16px; }
     .list-item { display: flex; gap: 14px; align-items: flex-start; }
     .list-icon { font-weight: 700; font-size: 18px; line-height: 1.5; flex-shrink: 0; }
-    .list-icon.check { color: var(--sage); }
-    .list-icon.cross { color: var(--clay); font-weight: 600; line-height: 1.45; }
-    .list-item span { font-size: 16px; line-height: 1.55; }
-    .list-item .do { color: #3f372c; }
-    .list-item .dont { color: var(--text-2); }
-    .donts-card { background: var(--card-beige); border-radius: 18px; padding: 34px 36px; }
+    .list-icon.check { color: var(--accent); }
+    .list-icon.cross { color: var(--tan); font-weight: 600; line-height: 1.45; }
+    .list-item span.do { font-size: 16px; line-height: 1.55; color: #2f3d34; }
+    .list-item span.dont { font-size: 16px; line-height: 1.55; color: var(--text-body); }
+    .donts-card { background: var(--card-green); border-radius: 18px; padding: 34px 36px; }
 
     /* ── Final CTA ── */
     .cta-final {
       background: var(--bg-cta);
-      padding: 88px 80px;
+      padding: 88px 72px;
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
       gap: 56px;
       align-items: center;
     }
     .cta-final h2 {
+      font-family: var(--font-head);
       font-size: 42px;
       font-weight: 700;
-      line-height: 1.1;
-      letter-spacing: -0.025em;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
       margin-bottom: 20px;
       text-wrap: balance;
     }
     .cta-final p {
       font-size: 18px;
       line-height: 1.6;
-      color: var(--text-2);
+      color: var(--text-body);
       margin-bottom: 34px;
       max-width: 440px;
     }
@@ -318,7 +340,7 @@
     .qr-caption {
       font-size: 14px;
       font-weight: 500;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       text-align: center;
       line-height: 1.5;
     }
@@ -326,8 +348,8 @@
     /* ── Footer ── */
     .footer {
       background: var(--footer-bg);
-      color: #cdbfa6;
-      padding: 30px 80px;
+      color: #a9b6a9;
+      padding: 30px 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -335,45 +357,89 @@
       gap: 16px;
       font-size: 13px;
     }
-    .footer-logo { font-size: 18px; font-weight: 700; color: #f7f3ec; }
-    .footer-logo em { font-style: normal; color: var(--clay-light); }
+    .footer-logo {
+      font-family: var(--font-head);
+      font-size: 18px;
+      font-weight: 700;
+      color: #a9b6a9;
+    }
+    .footer-logo em { font-style: normal; color: var(--green-light); }
 
     /* ── Responsive ── */
-    @media (max-width: 900px) {
-      .header { padding: 20px 24px; }
+    @media (max-width: 768px) {
+      .header {
+        padding: 16px 22px;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+      }
       .nav-links { display: none; }
+      .btn-sm { font-size: 14px; padding: 9px 16px; }
 
       .hero {
         grid-template-columns: 1fr;
-        padding: 52px 24px;
-        gap: 40px;
+        padding: 36px 22px;
+        gap: 32px;
       }
-      .hero h1 { font-size: 36px; }
-      .hero p { font-size: 17px; max-width: 100%; }
+      .hero h1 { font-size: 34px; line-height: 1.1; }
+      .hero p { font-size: 16px; max-width: 100%; }
+      .hero > div:first-child { display: flex; flex-direction: column; align-items: stretch; }
+      .eyebrow { align-self: flex-start; }
+      .hero .btn {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 16px;
+      }
+      .microcopy { text-align: center; }
 
-      .trust { padding: 20px 24px; gap: 14px; font-size: 14px; }
+      .trust {
+        padding: 20px 22px;
+        gap: 6px;
+        flex-direction: column;
+        text-align: center;
+        font-size: 14px;
+      }
       .trust-dot { display: none; }
 
-      .how { padding: 56px 24px; }
-      .how h2 { font-size: 28px; margin-bottom: 36px; }
+      .how { padding: 36px 22px; }
+      .how h2 { font-size: 26px; margin-bottom: 36px; }
+      .step-num { width: 32px; height: 32px; left: -17px; font-size: 14px; }
+      .step { padding-left: 28px; }
+      .step-body h3 { font-size: 17px; }
+      .step-body p { font-size: 15px; }
 
-      .promises { padding: 56px 24px; }
-      .promises h2 { font-size: 28px; }
-      .cards { grid-template-columns: 1fr; }
+      .promises { padding: 36px 22px; }
+      .promises h2 { font-size: 26px; }
+      .cards { grid-template-columns: 1fr; gap: 12px; }
+      .card { padding: 20px 22px; }
 
-      .donts { padding: 56px 24px; }
-      .donts h2 { font-size: 28px; }
-      .donts-grid { grid-template-columns: 1fr; gap: 32px; }
+      .donts { padding: 36px 22px; }
+      .donts h2 { font-size: 24px; margin-bottom: 32px; }
+      .donts-grid { grid-template-columns: 1fr; gap: 28px; }
 
       .cta-final {
         grid-template-columns: 1fr;
-        padding: 56px 24px;
-        gap: 32px;
+        padding: 40px 22px;
+        gap: 24px;
+        text-align: center;
       }
-      .cta-final h2 { font-size: 32px; }
+      .cta-final h2 { font-size: 28px; }
+      .cta-final p { font-size: 16px; max-width: 100%; }
+      .cta-final .btn {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 16px;
+      }
       .qr-card { display: none; }
 
-      .footer { padding: 24px; font-size: 12px; }
+      .footer {
+        padding: 24px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 12px;
+      }
     }
   </style>
 </head>
@@ -396,9 +462,9 @@
 <!-- HERO -->
 <section class="hero">
   <div>
-    <div class="eyebrow">Conversa, não planilha</div>
-    <h1>O seu dinheiro, explicado em uma conversa.</h1>
-    <p>Pergunte como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.</p>
+    <div class="eyebrow">Um passo de cada vez</div>
+    <h1>O seu dinheiro cresce quando você entende.</h1>
+    <p>Converse como quem fala com alguém de confiança. O FinEd responde com os seus dados reais — sem julgamento, sem jargão, no seu ritmo.</p>
     <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd"
        target="_blank" rel="noopener noreferrer"
        class="btn">Começar no WhatsApp <span class="arrow">→</span></a>
@@ -408,8 +474,8 @@
   <div class="chat">
     <div class="bubble bubble-in">Oi! Eu sou o FinEd. Quando você quiser, posso te mostrar pra onde foi o seu dinheiro este mês — com os seus dados reais, sem digitar nada.</div>
     <div class="bubble bubble-out">quanto eu gastei com delivery esse mês?</div>
-    <div class="bubble bubble-in">Você gastou <strong>R$ 420</strong> com delivery em junho — cerca de 18% acima da sua média dos últimos 3 meses. Quer ver como isso se compara com o resto do mês?</div>
-    <div class="bubble bubble-in">Ah, e achei uma assinatura de <strong>R$ 34,90</strong> cobrada há 5 meses que parece sem uso. Quer dar uma olhada?</div>
+    <div class="bubble bubble-in">Você gastou <strong>R$ 420</strong> com delivery em junho — cerca de 18% acima da sua média. Mas olha só: no geral você <strong>guardou R$ 320 a mais</strong> que no mês passado. 🌱</div>
+    <div class="bubble bubble-in">Achei também uma assinatura de <strong>R$ 34,90</strong> sem uso há 5 meses. Quer ver onde mais dá pra respirar?</div>
   </div>
 </section>
 
@@ -469,7 +535,7 @@
     </div>
     <div class="card">
       <h3>Sem julgamento</h3>
-      <p>Nada de "você gastou demais". Números com contexto, nunca como sentença.</p>
+      <p>Nada de "você gastou demais". Números com contexto, para você crescer no seu tempo.</p>
     </div>
   </div>
 </section>
@@ -479,7 +545,7 @@
   <h2>O que o FinEd faz — e o que não faz</h2>
   <div class="donts-grid">
     <div>
-      <div class="list-label sage">O FinEd faz</div>
+      <div class="list-label does">O FinEd faz</div>
       <div class="list-items">
         <div class="list-item"><span class="list-icon check">✓</span><span class="do">Mostra para onde vai o seu dinheiro, com os seus dados reais</span></div>
         <div class="list-item"><span class="list-icon check">✓</span><span class="do">Explica o que está acontecendo, sem jargão</span></div>
@@ -488,7 +554,7 @@
       </div>
     </div>
     <div class="donts-card">
-      <div class="list-label clay">O FinEd não faz</div>
+      <div class="list-label doesnt">O FinEd não faz</div>
       <div class="list-items">
         <div class="list-item"><span class="list-icon cross">✕</span><span class="dont">Não vende os seus dados</span></div>
         <div class="list-item"><span class="list-icon cross">✕</span><span class="dont">Não oferece nem recomenda crédito</span></div>
@@ -503,14 +569,14 @@
 <section class="cta-final">
   <div>
     <h2>A primeira conversa começa quando você quiser.</h2>
-    <p>Sem custo para começar e sem cobrança disfarçada. Você manda a primeira mensagem — o FinEd faz o resto, no seu ritmo.</p>
+    <p>Sem custo para começar e sem cobrança disfarçada. Você manda a primeira mensagem — o FinEd caminha com você a partir daí, no seu ritmo.</p>
     <a href="https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd"
        target="_blank" rel="noopener noreferrer"
        class="btn">Começar no WhatsApp <span class="arrow">→</span></a>
   </div>
   <div class="qr-card">
     <div id="qr-code"></div>
-    <span class="qr-caption">Aponte a câmera do<br>seu celular para começar</span>
+    <span class="qr-caption">Aponte a câmera do seu celular para começar</span>
   </div>
 </section>
 
@@ -528,8 +594,8 @@
         text: 'https://wa.me/5519998988178?text=Oi!%20Quero%20come%C3%A7ar%20no%20FinEd',
         width: 168,
         height: 168,
-        colorDark: '#342c22',
-        colorLight: '#fdfbf6',
+        colorDark: '#22302a',
+        colorLight: '#f6f7f3',
         correctLevel: QRCode.CorrectLevel.M
       });
     }
